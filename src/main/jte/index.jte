@@ -29,6 +29,5 @@
             <li>Nenhum estudante cadastrado.</li>
         @endfor
     </u>
-<p>teste</p>
 </body>
 </html>
